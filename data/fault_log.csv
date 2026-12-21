@@ -1,0 +1,351 @@
+fault_id,fault_type,order_id,payment_sequential,detail
+1,amount_mismatch,010d6db2f77220b394f147836c94f27b,1.0,settlement amount -1.88
+2,amount_mismatch,06ba77893723a9357f7e681bf336fb2c,1.0,settlement amount +10.44
+3,amount_mismatch,0c0b4c682dc77d70dbc4cf1ed44ede36,1.0,bank amount +4.59
+4,amount_mismatch,0c349a33319c2d39efe799b472d71e7d,1.0,bank amount -3.36
+5,amount_mismatch,0eef7e4ed65516867584806c217bd0f4,1.0,settlement amount -45.75
+6,amount_mismatch,0f75a37d009ad9d4a48e51e7cd1dff46,1.0,settlement amount -33.79
+7,amount_mismatch,12abcbedee4975eb8cb4b9c4a16a6945,1.0,settlement amount -5.92
+8,amount_mismatch,160420ae694e387c891a4443edb1466d,1.0,bank amount +13.79
+9,amount_mismatch,1eebc0c973e9abb0501e146fcc74b081,1.0,bank amount -16.63
+10,amount_mismatch,1f133ab6b29096670c6f0024ffa95d3f,1.0,bank amount -13.69
+11,amount_mismatch,22a0afb00de21962e96bef9ec5b51223,1.0,bank amount +2.43
+12,amount_mismatch,2cc24fbadbb75e8e8922ca2671262b0a,1.0,settlement amount -7.68
+13,amount_mismatch,3146e5198dddba5ff4a7843339a58226,1.0,settlement amount +8.51
+14,amount_mismatch,320dcf288de15e4ff06ebbfce4e42c78,1.0,settlement amount +6.39
+15,amount_mismatch,33526a04c7941ab386cc410962b171a0,1.0,bank amount -6.92
+16,amount_mismatch,3ab51ff55eebf63d3c2635757c61b5fc,1.0,settlement amount +17.52
+17,amount_mismatch,40cb5e00d417c4057d5253c48b887267,1.0,bank amount +2.40
+18,amount_mismatch,416947793fcfcfdb8304c26bc40fcb67,1.0,settlement amount -1.37
+19,amount_mismatch,437dbe46155da24f92d6b155899315b8,1.0,settlement amount +9.64
+20,amount_mismatch,49f0e82d2c3c46134f551799b3990bf9,1.0,settlement amount +7.29
+21,amount_mismatch,4ee9f75e09a75657760a8f88ee1da3a1,1.0,bank amount +9.79
+22,amount_mismatch,4f1583d080fe1eec5e509335d79b17c6,1.0,settlement amount +16.71
+23,amount_mismatch,5545b19e008b4a2989c495761e53456a,1.0,bank amount -18.79
+24,amount_mismatch,561a3b9c8e282502bd86b6504b17544b,1.0,bank amount +3.49
+25,amount_mismatch,56a4ac10a4a8f2ba7693523bb439eede,1.0,bank amount +5.27
+26,amount_mismatch,60b9132c2fd47eb78c1bcf2a3a621ea8,1.0,settlement amount +5.14
+27,amount_mismatch,61b1a17bdd024a92f00d79097599f221,1.0,settlement amount +4.74
+28,amount_mismatch,62fb9bca0ffbfb14ef2cc2b79b4434a5,1.0,bank amount -16.98
+29,amount_mismatch,66dbc9ec3eb2119ce225357587599804,1.0,bank amount +5.31
+30,amount_mismatch,673af36c8b5395e5199820c02b42abe9,1.0,bank amount +5.07
+31,amount_mismatch,675d6533ed09bea158fd932431474b82,1.0,bank amount -37.26
+32,amount_mismatch,68c76c01adcebe5c1bd51c0aa817bb76,1.0,bank amount -13.70
+33,amount_mismatch,6b0b9168bf15f093a0153ef4d51f60b4,1.0,settlement amount +3.33
+34,amount_mismatch,6b27e5ad651611d9467a393681ee0f7c,1.0,settlement amount -15.47
+35,amount_mismatch,6b89a78e042eff08232ab1fec808a30a,1.0,settlement amount -11.77
+36,amount_mismatch,7f01243bfbb619e73796571192245fce,1.0,bank amount -16.15
+37,amount_mismatch,803d9be249d7c523418ceffa07d99724,1.0,bank amount +14.54
+38,amount_mismatch,8084fb81dfc973b3d492e788bfe45ab7,1.0,bank amount -7.32
+39,amount_mismatch,82792f854bf7882eb02921129a2c8cb4,1.0,bank amount -11.96
+40,amount_mismatch,82ff712171b40c35233edbee68ab03e5,1.0,bank amount +5.50
+41,amount_mismatch,837a2b3fdf1af32fbddaedb82e8251fb,1.0,bank amount -8.75
+42,amount_mismatch,8c52dfcce0a3724101362890db77eb05,1.0,bank amount +2.29
+43,amount_mismatch,8fabd912f4e4dd0372ada8ca6633a738,1.0,bank amount -2.76
+44,amount_mismatch,91d8a1dadf0fcb4bdf82d88e8b82e9b9,1.0,settlement amount -7.59
+45,amount_mismatch,92758dbac7384604fdbbd5e1715a1625,1.0,bank amount +2.13
+46,amount_mismatch,92d1d8203d3deb0f8b536250763d8bca,1.0,settlement amount +7.23
+47,amount_mismatch,94779a352003cbec1931fe5d7b041f7e,1.0,settlement amount -8.04
+48,amount_mismatch,95c6db0572aa00cdfc22e3419805ffc0,1.0,settlement amount -39.16
+49,amount_mismatch,988601ceae0e294c4482e8ef89e4bfd7,1.0,settlement amount -32.50
+50,amount_mismatch,99f6d132908e686db5ad8db097e76aa3,1.0,settlement amount -11.70
+51,amount_mismatch,9f5721ac1a943468f5591f34f17bba7e,1.0,bank amount -25.62
+52,amount_mismatch,a0411a1811cf1c3c1312372cb0495c6f,1.0,bank amount +5.99
+53,amount_mismatch,a2b932dba58739e74b19e8216b7de165,1.0,settlement amount -2.77
+54,amount_mismatch,a54f14e8c617edc690ea2b56276d6743,1.0,settlement amount -4.14
+55,amount_mismatch,a6a81ef0cba0e11e230b4d19a6e8c559,1.0,bank amount +20.10
+56,amount_mismatch,a914054902523db41cb44dd114ef17ae,1.0,bank amount -8.67
+57,amount_mismatch,a9a67deaaaa7e71d9a725e722a09e22b,1.0,bank amount -7.39
+58,amount_mismatch,a9f360ab2855d6db342c8344cbfa5989,1.0,bank amount -17.68
+59,amount_mismatch,ad4725342567809f8d0b8230394585d1,1.0,settlement amount +24.83
+60,amount_mismatch,ad71363d48c02a2e93bc7f75ff187708,1.0,bank amount -23.54
+61,amount_mismatch,aee0d5464f3b889a06716a820b1a60e3,1.0,bank amount +16.71
+62,amount_mismatch,b4667cd2edff64c10f3994c1395c3e3a,1.0,bank amount -27.74
+63,amount_mismatch,b51858d1888f8dfa7ffe83f06fbcb3c3,1.0,settlement amount -2.28
+64,amount_mismatch,b7592da1b6c34d2b2404a7b6e8639376,1.0,bank amount -18.31
+65,amount_mismatch,ba1f4cf892df702e9b730cb54d9fb063,1.0,bank amount +13.15
+66,amount_mismatch,be003b92657e12fe422a450aacc1eed7,1.0,bank amount -4.98
+67,amount_mismatch,be0c42b7b7e9edd961e7d70426720a0d,1.0,settlement amount +5.28
+68,amount_mismatch,c2538621b0075c4349e5a100e773f9b5,1.0,settlement amount -7.09
+69,amount_mismatch,c6b0115592f584f15795ca244bd83fb2,1.0,settlement amount +4.59
+70,amount_mismatch,c9784c87841fb49ac88950030e64c514,1.0,settlement amount +7.77
+71,amount_mismatch,c9af5ac1e116ade464741593ef70e986,1.0,bank amount -49.00
+72,amount_mismatch,cab5ff5f1347330a7576a8aa80bd1774,1.0,settlement amount +9.90
+73,amount_mismatch,d2e1e475eb8219af9fae283307d88860,1.0,settlement amount -1.76
+74,amount_mismatch,d5c93f9528b5b9869e4c761fcde5a834,1.0,bank amount +4.98
+75,amount_mismatch,dadc329b35c6c0dcbe7c3ddb1923f51a,1.0,bank amount +31.82
+76,amount_mismatch,dbb786efd821d7f903d79cb502ba3083,1.0,bank amount -13.03
+77,amount_mismatch,dc40cf72430bda627804ff38c8fa6116,1.0,bank amount +1.66
+78,amount_mismatch,de8323147a3358b9c4720ae5e8ef668b,1.0,settlement amount +11.99
+79,amount_mismatch,df68ea0d1a2a2b9d4dfa236820acbe9c,2.0,settlement amount +17.62
+80,amount_mismatch,e0a45cc3c593cdc760688f91ab70bf49,1.0,bank amount -1.30
+81,amount_mismatch,e1f58cebd92cdac4b6f7f9a3814a0fb0,1.0,bank amount -12.35
+82,amount_mismatch,eb5427f4ff8a102106b236e05e751851,1.0,settlement amount -2.02
+83,amount_mismatch,ec22a18f14eba260f8f395dfc96fa72c,1.0,settlement amount -9.89
+84,amount_mismatch,edfdcf6318cb5f0d1adb6da5c0998e6e,1.0,settlement amount +2.47
+85,amount_mismatch,f38bba7355a2382087be5ad984cd1f40,1.0,bank amount -19.16
+86,amount_mismatch,f3f19665e7205700de2a40ff56bf2d28,1.0,settlement amount -14.65
+87,amount_mismatch,f5967f0a9a614d8ccb6b2c1c16bde5ed,1.0,bank amount -7.26
+88,amount_mismatch,f774c1e75cb8cc6d1d8a30c56d16bcda,1.0,bank amount +11.17
+89,amount_mismatch,fb4d41fc71d5a2350b182caae19fbd37,1.0,settlement amount +27.50
+90,amount_mismatch,fbb38f33f44df110ef060767b70bdfa3,1.0,settlement amount +94.02
+91,amount_mismatch,fc228341a432574ff5641358fba213c9,1.0,bank amount +0.68
+92,duplicate_settlement,003a94f778ef8cfd50247c8c1b582257,1.0,1 extra row(s)
+93,duplicate_settlement,040ffb806b943aa19e0b176e7746b2b7,1.0,1 extra row(s)
+94,duplicate_settlement,05be057d337a9ea02bb4111d054a670a,1.0,1 extra row(s)
+95,duplicate_settlement,0777f4238fa29d5c69367c8847a2f6ec,1.0,1 extra row(s)
+96,duplicate_settlement,07d395244b58ce72bbecdafbb1b60ace,1.0,1 extra row(s)
+97,duplicate_settlement,080c5db822472f28f4193dc902b9be32,1.0,1 extra row(s)
+98,duplicate_settlement,09b8d47d2f753e1c1ee4da43e4429ff5,1.0,1 extra row(s)
+99,duplicate_settlement,0d80282817c88ed77c05a7e4f72dec4f,1.0,1 extra row(s)
+100,duplicate_settlement,0ee8b349c2365dd4a396a819fc586cc1,1.0,1 extra row(s)
+101,duplicate_settlement,10f69c462a2c700cf1b141b9874af717,1.0,1 extra row(s)
+102,duplicate_settlement,12cbd6fae38a4bd1d77a7596eab0b7e1,1.0,2 extra row(s)
+103,duplicate_settlement,199c544290f4c34265e9b01c137baecd,1.0,1 extra row(s)
+104,duplicate_settlement,1bb1bff5951d630e985ec8d3f8037b86,1.0,2 extra row(s)
+105,duplicate_settlement,1cf471f71a04b68d1cda071b51d7e391,1.0,2 extra row(s)
+106,duplicate_settlement,20f7bd9604c674a8a5fb0e8673c5862d,1.0,1 extra row(s)
+107,duplicate_settlement,2b7e04dafad49a3e4eb2ee14ad07485a,1.0,1 extra row(s)
+108,duplicate_settlement,2cad1cf90acc3870d982eafa58b9a657,1.0,1 extra row(s)
+109,duplicate_settlement,2e6d1a5b1078618ff4227f69b4b37e3b,1.0,1 extra row(s)
+110,duplicate_settlement,2f50a3b610253bede0da1b660bf560b9,1.0,2 extra row(s)
+111,duplicate_settlement,336efd31419787f0000881576b3b0f0a,1.0,1 extra row(s)
+112,duplicate_settlement,3391274af8aa8372225f9c42c63d853e,1.0,1 extra row(s)
+113,duplicate_settlement,38f48d4adfebeacd5c07311b4502498f,1.0,1 extra row(s)
+114,duplicate_settlement,3b4a2b377fe671156cd586637d974f3f,1.0,1 extra row(s)
+115,duplicate_settlement,42bdbb46e62e202dd52f6691063aed2c,1.0,1 extra row(s)
+116,duplicate_settlement,45c6469f0136458ebcb1ae34e7a4c3b9,2.0,1 extra row(s)
+117,duplicate_settlement,48ea816d75222e26e37782d2ebe2ea5b,1.0,2 extra row(s)
+118,duplicate_settlement,51a9b8069f801dc897252c09cd5831ca,1.0,1 extra row(s)
+119,duplicate_settlement,56e26a902ce7881f0a64c34a8192b537,1.0,1 extra row(s)
+120,duplicate_settlement,597c2563d00470ca79904967e0cd6595,1.0,2 extra row(s)
+121,duplicate_settlement,5c52bc8eeaca96c7b9ed2d47db358f43,1.0,1 extra row(s)
+122,duplicate_settlement,5d00da307fb1f170ba75e37b6ff2343d,1.0,1 extra row(s)
+123,duplicate_settlement,5e2c33d2f30f75167981f86a98b727cf,1.0,2 extra row(s)
+124,duplicate_settlement,62977d4590bfc4beeeada22ce07ae17b,1.0,1 extra row(s)
+125,duplicate_settlement,64eda3241f07453a9d8aeb85428c18c5,1.0,1 extra row(s)
+126,duplicate_settlement,67f755ebeb35fe46f6e389a1148a0f22,1.0,2 extra row(s)
+127,duplicate_settlement,6c7ddb7af21aaa2a8ff9601aad32c94b,1.0,1 extra row(s)
+128,duplicate_settlement,6d1a52060faffae010ab6d691f913b7f,1.0,2 extra row(s)
+129,duplicate_settlement,6e53f3d94a384e3e000da1b6d43641ab,1.0,1 extra row(s)
+130,duplicate_settlement,7173f9c626f3e26e9c4c0033ebffe7d4,1.0,1 extra row(s)
+131,duplicate_settlement,71b9f09ef6a6f0957d9a0bceeaf7d97d,1.0,1 extra row(s)
+132,duplicate_settlement,7319603b942779e409adfcfb0759e351,1.0,1 extra row(s)
+133,duplicate_settlement,73eadd2f34b77806e8edd031b0bc427a,1.0,1 extra row(s)
+134,duplicate_settlement,7a2a38e90310dcc099d87233c2dd2fbc,1.0,2 extra row(s)
+135,duplicate_settlement,7f344d881ecc07068685ad394ed44715,1.0,2 extra row(s)
+136,duplicate_settlement,819c0a8de9efdc8a6886525a06dc7967,1.0,1 extra row(s)
+137,duplicate_settlement,929ccb6e3021ed4afe8860fe50791967,1.0,1 extra row(s)
+138,duplicate_settlement,9c77804d4075e1f321c74f7a62d1d016,1.0,2 extra row(s)
+139,duplicate_settlement,9f1d5df23613cd18005adb56a0a67feb,1.0,2 extra row(s)
+140,duplicate_settlement,9fb81511dfc1d6959ed1052930efd8a6,1.0,1 extra row(s)
+141,duplicate_settlement,a146cb08a9ef742c36b2e4052d3a24b2,1.0,1 extra row(s)
+142,duplicate_settlement,a2e1586a9d74f3d08df52b4eea515b6c,1.0,2 extra row(s)
+143,duplicate_settlement,ac7b697f61f36bfa2a98f18e8c065875,1.0,1 extra row(s)
+144,duplicate_settlement,b0fd41f0de4534ebb1756c04ea181aab,1.0,1 extra row(s)
+145,duplicate_settlement,b40657a8b73e674b61107a06e46b6f8d,1.0,1 extra row(s)
+146,duplicate_settlement,b48c09f638b289e9055c56ab3c3e4ae3,1.0,1 extra row(s)
+147,duplicate_settlement,b72bd7bf1e84a4cde235a7ffcc7542ca,1.0,1 extra row(s)
+148,duplicate_settlement,b9fb62bee137cab9842bf7427c640778,1.0,1 extra row(s)
+149,duplicate_settlement,be5cae366c82f548c9a28b353ab44dd0,1.0,1 extra row(s)
+150,duplicate_settlement,bfd8b65b23bbf044e7ae60f3682bc225,1.0,1 extra row(s)
+151,duplicate_settlement,ca207209c40b29d76714f77acf8189e5,1.0,1 extra row(s)
+152,duplicate_settlement,cb42f190850b7635860e5c9570d841cc,1.0,1 extra row(s)
+153,duplicate_settlement,cb78dafa7c2ca5d9eafdc6f02cd4f3b7,1.0,1 extra row(s)
+154,duplicate_settlement,cd0589dd69b11dbb8ca5adbe3fb753e6,1.0,1 extra row(s)
+155,duplicate_settlement,d1c064261a09ddbda89abe658558d56f,1.0,1 extra row(s)
+156,duplicate_settlement,d5e9734f54e05a41246389d38b732a51,1.0,1 extra row(s)
+157,duplicate_settlement,d8d281c1a1398a1e835fdc4adfb81e2a,1.0,1 extra row(s)
+158,duplicate_settlement,db0c4d3804fd0676152a2ac39cf5cc27,1.0,2 extra row(s)
+159,duplicate_settlement,dd21ec42c62a6f0292861be657c2286e,1.0,1 extra row(s)
+160,duplicate_settlement,df66e94131ba6d4c45c7b0f75680d29b,1.0,1 extra row(s)
+161,duplicate_settlement,e391c35b78728b170cead56c6a53980a,1.0,1 extra row(s)
+162,duplicate_settlement,e949e43f455d61de5d481021b84e66c6,1.0,1 extra row(s)
+163,duplicate_settlement,e9edb54bb4120f4f69c7b036cedbc5a6,1.0,1 extra row(s)
+164,duplicate_settlement,ee343d7247239b219a20b4cb63cee65d,1.0,1 extra row(s)
+165,late_refund,00310b0c75bb13015ec4d82d341865a4,,left unprocessed
+166,late_refund,078f6a01964ee122ef20881df839af31,,left unprocessed
+167,late_refund,1118f05e23d1a8082fa47f8a377de658,,processed 13 days after request
+168,late_refund,13d341318c77969f10d77e1382957542,,processed 18 days after request
+169,late_refund,1469262ec8414d0e3f821bda79cf14cc,,processed 13 days after request
+170,late_refund,230cb5ffb43a10662e4b64e7d02cd171,,processed 10 days after request
+171,late_refund,29b81e2d5bebb9616041efb0ebbc931d,,left unprocessed
+172,late_refund,30d7af26cb5f8577b5c6a0164dc814c5,,processed 12 days after request
+173,late_refund,454a297f19c15e3f7a16c16961029402,,left unprocessed
+174,late_refund,4a6f0e75398881152007f6ab2d3f5159,,processed 17 days after request
+175,late_refund,4b8e7900278770ffef6b0da3d58dff9a,,left unprocessed
+176,late_refund,4c1eb4e6d52d42048614e4c46f3c5f9e,,processed 10 days after request
+177,late_refund,4ed4fa202c468c14366fbf603c8698fd,,processed 10 days after request
+178,late_refund,5bca61e411c4fcce08327a8efc371911,,processed 20 days after request
+179,late_refund,671ac88df4b1b29a8c7a049140189bcd,,left unprocessed
+180,late_refund,6c16d886be4fe03174a289a4ca70a775,,processed 18 days after request
+181,late_refund,77afc8cdc7d93975016850b0b1b02c90,,processed 14 days after request
+182,late_refund,82b564e3b8efa4e060e5c950cb6fa9ad,,processed 10 days after request
+183,late_refund,8501926dd0837d694fc5af339c02a6b2,,processed 20 days after request
+184,late_refund,a162da83b66ff8c619d83b87c1de93b9,,processed 20 days after request
+185,late_refund,a9569e5470a944e2c8787ab08b6e26ed,,processed 14 days after request
+186,late_refund,a9c8ac0c26c178f0ad33618f96225a01,,processed 17 days after request
+187,late_refund,b3f1a526de73a85b4e83ac77cd483a05,,processed 17 days after request
+188,late_refund,caf12c43defcd1c679e73f2398192965,,processed 21 days after request
+189,late_refund,d35703faec55cda0ceeb4f50a4d584ae,,processed 10 days after request
+190,late_refund,d67b79fea59821fda4d363d337a56c3a,,left unprocessed
+191,late_refund,ee987bbabed0cc87dc5354eb2b661740,,processed 11 days after request
+192,missing_refund,0a0e76ba55e310fd24657a1f532b97c1,,refunds row deleted
+193,missing_refund,1046c724dec8bc31545703d07c378073,,refunds row deleted
+194,missing_refund,1d911134e95ec6f299e80fe19b5b88c5,,refunds row deleted
+195,missing_refund,4c5e883786df8d555be4dc12f11d3fe7,,refunds row deleted
+196,missing_refund,5f0dfd096a455e93ffb4ee0635b32264,,refunds row deleted
+197,missing_refund,73863aca434e1d117e45109bea6f1937,,refunds row deleted
+198,missing_refund,90eaac01afdf4e531a70ad869e092c75,,refunds row deleted
+199,missing_refund,ab6d84885a2b1513ec4035973c08460f,,refunds row deleted
+200,missing_refund,c9db1bfe07af2c4724a461a704c1ec67,,refunds row deleted
+201,missing_settlement,00a1e977cf6e672402963940db55d919,1.0,settlement and bank credit deleted
+202,missing_settlement,00e63486fad9d24645c9c84ed77c15fa,1.0,settlement and bank credit deleted
+203,missing_settlement,0343fa2096b6d04743321f9b9f62c1e0,1.0,settlement and bank credit deleted
+204,missing_settlement,076d1555fb53a89b0ef4d529e527a0f6,1.0,settlement and bank credit deleted
+205,missing_settlement,08bf457a7ecf8ba28efb48f0add11cca,1.0,settlement and bank credit deleted
+206,missing_settlement,0967ab27ef08c9ab5cb890eb3c1f8f5b,1.0,settlement and bank credit deleted
+207,missing_settlement,0a0bb5e5ea635dc355ca8ef22dfac150,1.0,settlement and bank credit deleted
+208,missing_settlement,0b3d6a3ba1e60a466b54775dcff1bf7d,1.0,settlement and bank credit deleted
+209,missing_settlement,0d8431891873947fe9dc5b7e980cbf39,1.0,settlement and bank credit deleted
+210,missing_settlement,10670df5f8bf4bf17a02524ee39b5b0b,1.0,settlement and bank credit deleted
+211,missing_settlement,13e22fa9743822ef30f7e3bdcfff69ee,1.0,settlement and bank credit deleted
+212,missing_settlement,1539046dbe3e4a2ea41e0fc3e7e50cc5,1.0,settlement and bank credit deleted
+213,missing_settlement,245a8cb9d360630691eb4449b1994017,1.0,settlement and bank credit deleted
+214,missing_settlement,2e1205ef23c9d6445449283ddfe660ad,1.0,settlement and bank credit deleted
+215,missing_settlement,346b2fb1fdc9e25b67e293bbd5fe9ec7,1.0,settlement and bank credit deleted
+216,missing_settlement,373fa646df70e5064388905c109571ec,1.0,settlement and bank credit deleted
+217,missing_settlement,38d11c87fc409de31e930084abb0c7a4,1.0,settlement and bank credit deleted
+218,missing_settlement,3c8d79ea0ac82caf57807f9cb39f8dee,1.0,settlement and bank credit deleted
+219,missing_settlement,3e08eeb1c28dd17c084f4c0924104e20,1.0,settlement and bank credit deleted
+220,missing_settlement,3e36ac046e031f1d3e1f8ce6767c018c,1.0,settlement and bank credit deleted
+221,missing_settlement,40e61df3e13139ca0731f9f2d68732b5,1.0,settlement and bank credit deleted
+222,missing_settlement,433998f702486cfc7c5431db579a4d8f,1.0,settlement and bank credit deleted
+223,missing_settlement,44b20f5d6219004069d1abcb71428560,1.0,settlement and bank credit deleted
+224,missing_settlement,456f9f06a58b9d22e98d54aeae391575,1.0,settlement and bank credit deleted
+225,missing_settlement,4cd9478b63edacb631dcf780b036b157,1.0,settlement and bank credit deleted
+226,missing_settlement,4dca9eeee0f0444664e0bb2522fea8c9,1.0,settlement and bank credit deleted
+227,missing_settlement,5128bbf180434cd939884e273629de98,1.0,settlement and bank credit deleted
+228,missing_settlement,54ac8f134227883330db3517a19b4b5c,1.0,settlement and bank credit deleted
+229,missing_settlement,5b0a937c574c108a5e2359af5665b99a,1.0,settlement and bank credit deleted
+230,missing_settlement,5c85debdfc8ce1c52ffca18216568be9,1.0,settlement and bank credit deleted
+231,missing_settlement,5cd1f67d76b653cb354391539321edf4,1.0,settlement and bank credit deleted
+232,missing_settlement,5dc2065524809a87208d760d279f88ca,1.0,settlement and bank credit deleted
+233,missing_settlement,60d517144cee8ca15bbbc4d52213b8a7,1.0,settlement and bank credit deleted
+234,missing_settlement,61c6a9da54016bc445060257391cf4d2,1.0,settlement and bank credit deleted
+235,missing_settlement,622997993a84db3955ea0b62e26dbbe0,1.0,settlement and bank credit deleted
+236,missing_settlement,64a812d3c23a4c2da0e1fb5a70e2a23f,1.0,settlement and bank credit deleted
+237,missing_settlement,667a47b3d52c6e88390b50708a061561,1.0,settlement and bank credit deleted
+238,missing_settlement,678ec27e8a4c8d92384bd0834f21b308,1.0,settlement and bank credit deleted
+239,missing_settlement,6a246b3a7847ecd748e7b26e64256c0e,1.0,settlement and bank credit deleted
+240,missing_settlement,6f7e43972ed0a7fdbf29edf7cde6d2ad,1.0,settlement and bank credit deleted
+241,missing_settlement,703a50ce51c6547dfde74fd28cd92343,1.0,settlement and bank credit deleted
+242,missing_settlement,72074174b87a13299e5d0aad2dae6137,1.0,settlement and bank credit deleted
+243,missing_settlement,73c772511dcde525870ffbe869770da0,1.0,settlement and bank credit deleted
+244,missing_settlement,7725825d039fc1f0ceb7635e3f7d9206,1.0,settlement and bank credit deleted
+245,missing_settlement,77c514940a145ab624fa7ec202ef6dae,1.0,settlement and bank credit deleted
+246,missing_settlement,78c68db8e7034d43fdfa205630fe7826,1.0,settlement and bank credit deleted
+247,missing_settlement,7d0408fa5d2829c175c99499e5aeb226,1.0,settlement and bank credit deleted
+248,missing_settlement,7e2f198c10c1ac5ad206ebcdb1f18861,1.0,settlement and bank credit deleted
+249,missing_settlement,80503508be2a3417d594a5d158c22ec1,1.0,settlement and bank credit deleted
+250,missing_settlement,89d32b64af005178b318f76cd60f2c3c,1.0,settlement and bank credit deleted
+251,missing_settlement,8b5bc64e2f7c0a6f2e693d56b3aa74c9,1.0,settlement and bank credit deleted
+252,missing_settlement,8ec0671b1fcacf329783aefb39813a64,1.0,settlement and bank credit deleted
+253,missing_settlement,935337c314d75668fe94f2a51ade79a3,1.0,settlement and bank credit deleted
+254,missing_settlement,95d48dfe4e0e1340d723337fb3a8ca68,1.0,settlement and bank credit deleted
+255,missing_settlement,99ae4dfbf51fa5875227d43e7b5c95c1,1.0,settlement and bank credit deleted
+256,missing_settlement,a0190a8aa681fe129b9a9ae80dfd9266,1.0,settlement and bank credit deleted
+257,missing_settlement,a0f8cdef3a3387782a94be2247a45238,1.0,settlement and bank credit deleted
+258,missing_settlement,a5a6776969179ec8c6942c432d35bf3a,1.0,settlement and bank credit deleted
+259,missing_settlement,a605e090234561f97bea7da842220f0d,1.0,settlement and bank credit deleted
+260,missing_settlement,a7812cdb3ea9fe478b52292849c0c261,1.0,settlement and bank credit deleted
+261,missing_settlement,a84a154c67bdaf74f92aa059d7f84025,1.0,settlement and bank credit deleted
+262,missing_settlement,a9ef90b7e8572edf6aa35360c03236e5,1.0,settlement and bank credit deleted
+263,missing_settlement,ac68ca3267acd54af9b04f0b8f63b7e1,1.0,settlement and bank credit deleted
+264,missing_settlement,ad44a0bda2bbb5a18a19f298832cd566,1.0,settlement and bank credit deleted
+265,missing_settlement,adc0c438fc69e3d7797ed563551573c3,1.0,settlement and bank credit deleted
+266,missing_settlement,af6e07a86cda553646ea0f7039453591,1.0,settlement and bank credit deleted
+267,missing_settlement,b266c12d9bececa3942c1bef84f13716,1.0,settlement and bank credit deleted
+268,missing_settlement,b3b54427f53d13f6063ef7007bf7d371,1.0,settlement and bank credit deleted
+269,missing_settlement,b836e1c1c40c654579a704da62705543,1.0,settlement and bank credit deleted
+270,missing_settlement,bbac13f5b68d5b86c46f0a89a014b5e5,1.0,settlement and bank credit deleted
+271,missing_settlement,be9fb10d58d9a2df903271600e76e32f,1.0,settlement and bank credit deleted
+272,missing_settlement,c1f7501bdc05e68361a9d1c71ef75dcc,1.0,settlement and bank credit deleted
+273,missing_settlement,c69f4cc5c5972fa769d36bfdfc17894c,1.0,settlement and bank credit deleted
+274,missing_settlement,cc28b66895e0f6bfd7050ab5bc7b39bd,1.0,settlement and bank credit deleted
+275,missing_settlement,cd896f1a6e1a6dd77ebc7cd87c831066,1.0,settlement and bank credit deleted
+276,missing_settlement,d1a6ee88427645deee3a642c9f27e39a,1.0,settlement and bank credit deleted
+277,missing_settlement,d42a225e3dd74ca33d58bc18a87a328a,1.0,settlement and bank credit deleted
+278,missing_settlement,d454b242faeb348060250fcf92c1db01,1.0,settlement and bank credit deleted
+279,missing_settlement,d5d91beade5592a7f19b57ef4910572e,1.0,settlement and bank credit deleted
+280,missing_settlement,dadeb032c1f01467182f4f0716bdd141,1.0,settlement and bank credit deleted
+281,missing_settlement,dced68d765c92476f957de16fe116ecc,1.0,settlement and bank credit deleted
+282,missing_settlement,df9eb91b90f72e0b73a3b71466a9a44f,1.0,settlement and bank credit deleted
+283,missing_settlement,e2101b7f68035b709716010fb28abb99,1.0,settlement and bank credit deleted
+284,missing_settlement,e23252bcb975a2302c451aedc2e24ab9,1.0,settlement and bank credit deleted
+285,missing_settlement,e2ae500f28aab47adcb9f215fac99b5b,1.0,settlement and bank credit deleted
+286,missing_settlement,eaa57ad5c8ee40c146f63a96ebe98295,1.0,settlement and bank credit deleted
+287,missing_settlement,ecbd8d5fbb12d972ba4a898ce0bd43d4,1.0,settlement and bank credit deleted
+288,missing_settlement,ee08d8ee1e91201837b8d764336db291,1.0,settlement and bank credit deleted
+289,missing_settlement,fe060c64faf15963690f95b750ec2301,1.0,settlement and bank credit deleted
+290,missing_settlement,fe386506094fadffd450e5754b5d9c17,1.0,settlement and bank credit deleted
+291,missing_settlement,fe52796ecc672e9bd061049987e19829,1.0,settlement and bank credit deleted
+292,no_bank_credit,008819c6d5f6da6fa5cd9d50ca927cf4,1.0,bank credit deleted
+293,no_bank_credit,038f8b45fafa1130d2557e5b8dfd5d71,1.0,bank credit deleted
+294,no_bank_credit,0a05e512c3e656802c930be4c1766c2a,1.0,bank credit deleted
+295,no_bank_credit,0af07373c6e0f41a0660087bf63d7c64,1.0,bank credit deleted
+296,no_bank_credit,0d33a1e4f7c4426e2adf540cb219baef,1.0,bank credit deleted
+297,no_bank_credit,123aa2088a801eabe35c3c67444e5fdf,1.0,bank credit deleted
+298,no_bank_credit,263f3f7d242662e761668500f88a6e92,1.0,bank credit deleted
+299,no_bank_credit,2657524b4f269657a166535a1cb3fc3f,1.0,bank credit deleted
+300,no_bank_credit,27bc27fbc876aa11a925efac34583f63,1.0,bank credit deleted
+301,no_bank_credit,2935c56eef4b858e80e28d27d3243b33,1.0,bank credit deleted
+302,no_bank_credit,2d418742b39100d2fbaf280becbfe159,1.0,bank credit deleted
+303,no_bank_credit,2eb8d7103527b48ed39070bd8cb2368e,1.0,bank credit deleted
+304,no_bank_credit,38a76f00d5b3c97a558f376ff43a1d15,1.0,bank credit deleted
+305,no_bank_credit,38f6871a527b1bba63f4db9b0f3dee2d,1.0,bank credit deleted
+306,no_bank_credit,3d34e2eec4245acada65a41a949f2568,1.0,bank credit deleted
+307,no_bank_credit,3e5a5f26a57dc7918c951081887b0e88,1.0,bank credit deleted
+308,no_bank_credit,4989f3f8cec2a6f73b0d121c0e134624,1.0,bank credit deleted
+309,no_bank_credit,4d4ef6cd8147028ffd8c18dc0f6e3050,1.0,bank credit deleted
+310,no_bank_credit,60ff47e655e87de64037be5d1f09ce7d,1.0,bank credit deleted
+311,no_bank_credit,639a1c4782f8e67202d43d0e4b72e721,1.0,bank credit deleted
+312,no_bank_credit,6ea09ab8953f7fda1f69d387c9d252eb,1.0,bank credit deleted
+313,no_bank_credit,728aef02244c36e1fc4ccfa9c0399c7c,1.0,bank credit deleted
+314,no_bank_credit,74599b2f01a4dc2150e3e9c9d8ecab7f,1.0,bank credit deleted
+315,no_bank_credit,7a268da1c6173cf3d0847a89afdaf84e,1.0,bank credit deleted
+316,no_bank_credit,80d817467dc3d0a4bb5ab8986c962b1f,1.0,bank credit deleted
+317,no_bank_credit,81ed84aeb6c20f643158b0e0ec587bd2,1.0,bank credit deleted
+318,no_bank_credit,859b8b69ff63d94b4c45df72adb387b2,1.0,bank credit deleted
+319,no_bank_credit,8784fd2fe0b3a9135334c0e4cc81b1f0,1.0,bank credit deleted
+320,no_bank_credit,8aea472a57fff07c40f9c6a4caaa3234,1.0,bank credit deleted
+321,no_bank_credit,92d1957925a4ee51cc53c8155c41ba02,1.0,bank credit deleted
+322,no_bank_credit,94a053909aea9a581821afd1e55e2776,1.0,bank credit deleted
+323,no_bank_credit,9702b284912de5c57518af9f8220246c,1.0,bank credit deleted
+324,no_bank_credit,9ea96bace1093d93e7fcbdfabc1dc830,1.0,bank credit deleted
+325,no_bank_credit,a2c31cac6514866fed16c4aa57c6f773,1.0,bank credit deleted
+326,no_bank_credit,a2ef683013be03a1d7903ecc7d17d48d,1.0,bank credit deleted
+327,no_bank_credit,a3bbe9aebc3d205399f59fadf59e9d42,1.0,bank credit deleted
+328,no_bank_credit,a4d7caf7570d02134caf5b8425c515d8,1.0,bank credit deleted
+329,no_bank_credit,a5a13962daf17458e2139021d0ba97f3,1.0,bank credit deleted
+330,no_bank_credit,a5d865e12e7e0f8952334691874959df,1.0,bank credit deleted
+331,no_bank_credit,ab75125adb0d56e4a58e073b90b7b6c6,1.0,bank credit deleted
+332,no_bank_credit,add3094f9efba79b138dd089077c8e20,1.0,bank credit deleted
+333,no_bank_credit,b27afd384fc03b22ea356feec6f95dbf,1.0,bank credit deleted
+334,no_bank_credit,b2cc014ee51b0ca758fa72abdc54d199,1.0,bank credit deleted
+335,no_bank_credit,b6054dd0191c75f47635c7b3512b780c,1.0,bank credit deleted
+336,no_bank_credit,b81909d99454a0227bc01cc241ef921a,1.0,bank credit deleted
+337,no_bank_credit,b97ca938c0a55ff9a5b2a89081b4b677,1.0,bank credit deleted
+338,no_bank_credit,be315a78a8989c669993c22b50f3920c,1.0,bank credit deleted
+339,no_bank_credit,c24779f7bd7454db6631b1320d0bac1f,1.0,bank credit deleted
+340,no_bank_credit,cf50674c8453f9984efb699f372e3113,1.0,bank credit deleted
+341,no_bank_credit,d802b8adcfb2cc03772c0645c9257a4a,1.0,bank credit deleted
+342,no_bank_credit,d821b5e67b0018013d207479dfdfccd6,1.0,bank credit deleted
+343,no_bank_credit,d85553b6a0d18ab73d361def4c79d08f,1.0,bank credit deleted
+344,no_bank_credit,de4f573359ebca3ee24bbe7cddb31052,1.0,bank credit deleted
+345,no_bank_credit,ec082d3ffd103096f9274b6247217ff9,1.0,bank credit deleted
+346,no_bank_credit,ec61ed5b0c3025621b3c2f416ebbcfb3,1.0,bank credit deleted
+347,refund_amount_mismatch,0b16257b1b7ee0922ea03954f2cae85a,,refund amount -11.03
+348,refund_amount_mismatch,24c30ddeb5a4b85a61bbb58b9e3d66c9,,refund amount -7.23
+349,refund_amount_mismatch,9021cf1919f615a121410790dcce848f,,refund amount -10.20
+350,refund_amount_mismatch,a37ddd895baf6a663cd42465aa1a1d10,,refund amount -4.60

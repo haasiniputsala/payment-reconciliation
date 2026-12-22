@@ -1,4 +1,5 @@
-# Payment Reconciliation & Exception Monitoring (Olist + Synthetic Ledger)
+# Payment Reconciliation & Exception Monitoring 
+(Olist + Synthetic Ledger)
 
 End-to-end payment reconciliation system built against a 35-rule Functional Requirements Document (FRD v3.0), implemented in **PostgreSQL (Supabase)** and **Python (Google Colab)**. Detects settlement, bank-credit, and refund discrepancies across 50,000 in-scope payments and outputs a prioritized exception queue with aging, severity, discrepancy value, and recommended ops actions.
 
